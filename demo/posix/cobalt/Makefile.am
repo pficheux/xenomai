@@ -10,6 +10,7 @@ demo_PROGRAMS = 	\
 	eth_p_all	\
 	iddp-label	\
 	iddp-sendrecv	\
+	xenomai-pthread	\
 	xddp-echo	\
 	xddp-label	\
 	xddp-stream
@@ -59,6 +60,11 @@ iddp_sendrecv_SOURCES = iddp-sendrecv.c
 iddp_sendrecv_CPPFLAGS = $(cppflags)
 iddp_sendrecv_LDFLAGS = $(ldflags)
 iddp_sendrecv_LDADD = $(ldadd)
+
+xenomai_pthread_SOURCES = xenomai-pthread.c
+xenomai_pthread_CPPFLAGS = $(cppflags)
+xenomai_pthread_LDFLAGS = $(ldflags)
+xenomai_pthread_LDADD = $(ldadd)
 
 xddp_echo_SOURCES = xddp-echo.c
 xddp_echo_CPPFLAGS = $(cppflags)
