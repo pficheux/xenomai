@@ -11,6 +11,7 @@ demo_PROGRAMS = 	\
 	iddp-label	\
 	iddp-sendrecv	\
 	xenomai-pthread	\
+	xenomai-send	\
 	rtserial-send	\
 	xddp-echo	\
 	xddp-label	\
@@ -66,6 +67,11 @@ xenomai_pthread_SOURCES = xenomai-pthread.c
 xenomai_pthread_CPPFLAGS = $(cppflags)
 xenomai_pthread_LDFLAGS = $(ldflags)
 xenomai_pthread_LDADD = $(ldadd)
+
+xenomai_send_SOURCES = xenomai-send.c
+xenomai_send_CPPFLAGS = $(cppflags)
+xenomai_send_LDFLAGS = $(ldflags)
+xenomai_send_LDADD = $(ldadd)
 
 rtserial_send_SOURCES = rtserial-send.c
 rtserial_send_CPPFLAGS = $(cppflags)
